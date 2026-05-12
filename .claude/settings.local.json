@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(& \"C:\\\\Users\\\\Zoheir\\\\OneDrive\\\\Desktop\\\\BitFollow\\\\blockchain-intelligence\\\\venv\\\\Scripts\\\\python.exe\" -m ensurepip --upgrade)",
+      "PowerShell(& \"C:\\\\Users\\\\Zoheir\\\\OneDrive\\\\Desktop\\\\BitFollow\\\\blockchain-intelligence\\\\venv\\\\Scripts\\\\python.exe\" -m pip install apscheduler)",
+      "PowerShell(node --version)",
+      "PowerShell(npm --version)"
+    ]
+  }
+}

@@ -1,0 +1,6 @@
+google-cloud-bigquery
+fastapi
+uvicorn[standard]
+psycopg2-binary
+python-dotenv
+apscheduler
